@@ -1,0 +1,15 @@
+{
+  "name": "Stock Roma",
+  "short_name": "Stock Roma",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#10172f",
+  "theme_color": "#10172f",
+  "icons": [
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
